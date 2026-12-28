@@ -1,3 +1,3 @@
-# VoltageOS_release
+# VoltageOS for Samsung Galaxy A9 (2018)
 
-VoltageOS builds for Samsung Galaxy A9 (2018) (a9y18qlte).
+[Releases](https://github.com/a9y18qlte-open/VoltageOS_release/releases)
